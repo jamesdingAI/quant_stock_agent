@@ -1,56 +1,40 @@
-# 虚拟环境
-.venv311/
-
-# 临时文件和目录
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.pyo
+*.pyd
 *.so
-.Python
 
-# IDE相关文件
-.idea/
+# Virtual environments
+.venv*/
+venv/
+ENV/
+env/
+
+# IDE/Editor
 .vscode/
-*.swp
-*.swo
-*~
+.idea/
 
-# 操作系统文件
+# OS
 .DS_Store
 Thumbs.db
 
-# 测试和缓存
-.cache/
-.coverage
-.coverage.*
-.tox/
-.pytest_cache/
-
-# 文档构建目录
-build/
+# Build/Dist
 dist/
-*.egg-info/
+build/
 
-# 日志文件
+# Streamlit & caches
+.streamlit/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Qlib temp/data caches
+tmp_qlib_main/
+.qlib/
+.qlib_cache/
+
+# Logs
 *.log
-logs/
 
-# 数据库文件
-*.db
-*.sqlite
-*.sqlite3
-
-# 压缩文件
-*.zip
-*.tar.gz
-*.tar.bz2
-
-# 环境变量
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# scripts文件夹（根据需求忽略）
-scripts/
+# Large archives not needed
+qlib-main.zip
